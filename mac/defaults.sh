@@ -12,6 +12,9 @@ osascript -e 'tell application "System Preferences" to quit'
 # Ask for the administrator password upfront
 sudo -v
 
+# Disable sound on boot
+sudo nvram SystemAudioVolume=" "
+
 # Set highlight color
 defaults write NSGlobalDomain AppleHighlightColor -string "0.5882 0.8824 0.8824"
 
@@ -147,6 +150,7 @@ defaults write com.apple.dock mru-spaces -bool false
 defaults write com.apple.dock showhidden -bool true
 
 # Privacy: don’t send search queries to Apple
+defaults write com.apple.Safari UniversalSearchEnabled -bool false
 defaults write com.apple.Safari SuppressSearchSuggestions -bool true
 
 # Show the full URL in the address bar (note: this still hides the scheme)
