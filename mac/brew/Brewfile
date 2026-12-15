@@ -1,8 +1,3 @@
-# Brewfile to be used with `brew bundle`
-
-# Taps
-tap "homebrew/bundle"
-
 # Formulae
 brew "zsh"
 brew "git"
